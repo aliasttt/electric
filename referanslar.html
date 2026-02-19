@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ömer Usta Elektrik referansları ve tamamlanan işler galerisi. Arıza, montaj, uydu, aydınlatma projeleri.">
+  <title>Referanslar & Galeri | Ömer Usta Elektrik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>Ömer Usta Elektrik</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="referanslar.html" class="active">Referanslar</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <a href="tel:+905551234567" class="btn btn-nav">Hemen Ara</a>
+      <button class="hamburger" id="hamburger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-bg" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920');"></div>
+    <div class="page-banner-overlay"></div>
+    <div class="container">
+      <h1 class="reveal">Referanslar & Galeri</h1>
+      <p class="reveal" style="position:relative;z-index:2;color:var(--color-text-muted);margin-top:0.5rem;">Tamamladığımız elektrik işleri</p>
+    </div>
+  </section>
+
+  <main class="section section-dark">
+    <div class="container">
+      <div class="gallery-filters" id="galleryFilters">
+        <button type="button" class="active" data-filter="all">Tümü</button>
+        <button type="button" data-filter="ariza">Arıza</button>
+        <button type="button" data-filter="montaj">Montaj</button>
+        <button type="button" data-filter="uydu">Uydu</button>
+        <button type="button" data-filter="aydinlatma">Aydınlatma</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-category="ariza">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600" alt="Arıza onarım">
+        </div>
+        <div class="gallery-item" data-category="montaj">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600" alt="Tesisat montaj">
+        </div>
+        <div class="gallery-item" data-category="aydinlatma">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="LED aydınlatma">
+        </div>
+        <div class="gallery-item" data-category="uydu">
+          <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600" alt="Uydu anten">
+        </div>
+        <div class="gallery-item" data-category="ariza">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600" alt="Pano arıza">
+        </div>
+        <div class="gallery-item" data-category="aydinlatma">
+          <img src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=600" alt="Spot montaj">
+        </div>
+        <div class="gallery-item" data-category="montaj">
+          <img src="https://images.unsplash.com/photo-1558002038-10559092a5d2?w=600" alt="Diyafon montaj">
+        </div>
+        <div class="gallery-item" data-category="uydu">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="Uydu kurulum">
+        </div>
+        <div class="gallery-item" data-category="montaj">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621ddc0f?w=600" alt="Elektrik işleri">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span>Ömer Usta Elektrik</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="referanslar.html">Referanslar</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <p class="footer-copy">© 2025 Ömer Usta Elektrik.</p>
+    </div>
+  </footer>
+
+  <a href="tel:+905551234567" class="floating-call" aria-label="Ara">📞</a>
+  <a href="https://wa.me/905551234567" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

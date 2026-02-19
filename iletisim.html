@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ömer Usta Elektrik iletişim - Kayseri Melikgazi. Hemen arayın veya form ile teklif alın. 7/24 destek.">
+  <title>İletişim | Ömer Usta Elektrik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>Ömer Usta Elektrik</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="referanslar.html">Referanslar</a>
+        <a href="iletisim.html" class="active">İletişim</a>
+      </nav>
+      <a href="tel:+905551234567" class="btn btn-nav">Hemen Ara</a>
+      <button class="hamburger" id="hamburger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-bg" style="background-image: url('https://images.unsplash.com/photo-1581092160607-ee22621ddc0f?w=1920');"></div>
+    <div class="page-banner-overlay"></div>
+    <div class="container">
+      <h1 class="reveal">İletişim</h1>
+      <p class="reveal" style="position:relative;z-index:2;color:var(--color-text-muted);margin-top:0.5rem;">7/24 bize ulaşın</p>
+    </div>
+  </section>
+
+  <main class="section section-dark">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-map reveal">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24670.539279!2d35.4833!3d38.7205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152b0f14c12b3b3b%3A0x6b12b3b3b3b3b3b!2sMelikgazi%2C%20Kayseri!5e0!3m2!1str!2str!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ömer Usta Elektrik - Kayseri Melikgazi"></iframe>
+        </div>
+        <div class="contact-form-wrap" id="form">
+          <h2 class="section-title" style="text-align:left;margin-bottom:1.5rem;">Teklif veya Bilgi Alın</h2>
+          <form class="contact-form reveal" id="contactForm" action="#" method="post">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder=" " required>
+              <label for="name">Ad Soyad</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" placeholder=" " required>
+              <label for="phone">Telefon</label>
+            </div>
+            <div class="form-group">
+              <select id="service" name="service" required>
+                <option value="" disabled selected></option>
+                <option value="ariza">Arıza Onarım</option>
+                <option value="aydinlatma">LED / Aydınlatma</option>
+                <option value="uydu">Uydu Anten</option>
+                <option value="diyafon">Diyafon Sistemi</option>
+                <option value="tesisat">Tesisat / Pano</option>
+                <option value="koruma">Koruma Sistemleri</option>
+                <option value="diger">Diğer</option>
+              </select>
+              <label for="service">Hizmet</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" placeholder=" " rows="4"></textarea>
+              <label for="message">Mesajınız</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Gönder</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span>Ömer Usta Elektrik</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="referanslar.html">Referanslar</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <p class="footer-copy">© 2025 Ömer Usta Elektrik.</p>
+    </div>
+  </footer>
+
+  <a href="tel:+905551234567" class="floating-call" aria-label="Ara">📞</a>
+  <a href="https://wa.me/905551234567" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
